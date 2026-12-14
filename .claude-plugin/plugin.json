@@ -1,0 +1,6 @@
+{
+  "name": "dinner-planner",
+  "description": "冷蔵庫の在庫と過去の献立記録から、夕飯を5案出すスキル",
+  "author": { "name": "oie-rikuto" },
+  "repository": "https://github.com/oie-rikuto/dinner-planner"
+}

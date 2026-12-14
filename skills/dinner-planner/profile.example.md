@@ -1,6 +1,6 @@
-# プロフィール(このファイルを profile.md にコピーして記入)
+# プロフィール(このファイルをコピーして記入)
 
-profile.md は .gitignore で追跡対象外。
+保存先は ~/.claude/dinner-planner/profile.md。リポジトリには含めない。
 
 - 人数:
 - 苦手・アレルギー:

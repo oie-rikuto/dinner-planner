@@ -1,22 +1,22 @@
 # dinner-planner
 
-冷蔵庫の在庫と過去の献立記録から、夕飯を5案出すスキル。
+冷蔵庫の在庫と過去の献立記録から、夕飯を5案出す Claude Code のスキル(プラグイン)。
 
 ## インストール
 
-1. [dinner-planner.skill](dinner-planner.skill) をダウンロードする。
-2. Claude のスキル設定からアップロードする(組織の設定によっては使えません)。
+Claude Code で次を実行する。
 
-Claude Code では、ファイルを展開して `~/.claude/skills/` に置く。
-
-```sh
-unzip dinner-planner.skill -d ~/.claude/skills/
 ```
+/plugin marketplace add oie-rikuto/dinner-planner
+/plugin install dinner-planner@oie-rikuto
+```
+
+「今日の夕飯どうしよう」と話しかけるか、`/dinner-planner:dinner-planner` で呼び出す。
 
 ## プロフィールの設定
 
-人数、アレルギー、調理器具などは、初回に Claude に伝えて「夕飯ノート」のプロフィール欄に記録してもらう。
-
 アレルギーがある場合は、最初の献立を頼むときに必ず伝える。
 
-ファイルで管理する場合は、インストール先の `profile.example.md` を `profile.md` にコピーして記入する。`profile.md` は公開しないこと。
+ファイルで管理する場合は、[profile.example.md](skills/dinner-planner/profile.example.md) を `~/.claude/dinner-planner/profile.md` にコピーして記入する。
+
+夕飯ノートは、ドキュメント機能が無い環境では `~/.claude/dinner-planner/夕飯ノート.md` に保存される。どちらもプラグインの外にあるので、更新しても消えない。

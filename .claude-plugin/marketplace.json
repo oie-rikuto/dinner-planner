@@ -1,0 +1,12 @@
+{
+  "name": "oie-rikuto",
+  "description": "oie-rikuto のスキル",
+  "owner": { "name": "oie-rikuto" },
+  "plugins": [
+    {
+      "name": "dinner-planner",
+      "source": "./",
+      "description": "冷蔵庫の在庫と過去の献立記録から、夕飯を5案出すスキル"
+    }
+  ]
+}
